@@ -1,0 +1,206 @@
+[
+  {
+    "id": "hej",
+    "text": "Hej! Välkommen till Kottens affär. Vad vill du leka?"
+  },
+  {
+    "id": "klar",
+    "text": "Vad roligt vi lekte! Vill du leka en gång till?"
+  },
+  {
+    "id": "bra-1",
+    "text": "Bra!"
+  },
+  {
+    "id": "bra-2",
+    "text": "Ja, precis!"
+  },
+  {
+    "id": "visa",
+    "text": "Titta, Kotten visar dig."
+  },
+  {
+    "id": "handla-intro",
+    "text": "Kotten ska handla. Titta på listan. Hitta sakerna på hyllorna och lägg dem i korgen."
+  },
+  {
+    "id": "handla-inte",
+    "text": "Den står inte på listan. Titta på listan igen."
+  },
+  {
+    "id": "handla-redan",
+    "text": "Den har du redan lagt i korgen."
+  },
+  {
+    "id": "handla-kassa",
+    "text": "Nu ska vi betala. Lägg ett mynt på varje prick."
+  },
+  {
+    "id": "handla-tack",
+    "text": "Tack! Nu är allt betalt."
+  },
+  {
+    "id": "namn-apple",
+    "text": "Ett äpple."
+  },
+  {
+    "id": "namn-banan",
+    "text": "En banan."
+  },
+  {
+    "id": "namn-paron",
+    "text": "Ett päron."
+  },
+  {
+    "id": "namn-apelsin",
+    "text": "En apelsin."
+  },
+  {
+    "id": "namn-morot",
+    "text": "En morot."
+  },
+  {
+    "id": "namn-tomat",
+    "text": "En tomat."
+  },
+  {
+    "id": "namn-gurka",
+    "text": "En gurka."
+  },
+  {
+    "id": "namn-brod",
+    "text": "Ett bröd."
+  },
+  {
+    "id": "namn-bulle",
+    "text": "En bulle."
+  },
+  {
+    "id": "namn-mjolk",
+    "text": "Ett paket mjölk."
+  },
+  {
+    "id": "ett",
+    "text": "Ett!"
+  },
+  {
+    "id": "tva",
+    "text": "Två!"
+  },
+  {
+    "id": "tre",
+    "text": "Tre!"
+  },
+  {
+    "id": "fyra",
+    "text": "Fyra!"
+  },
+  {
+    "id": "fem",
+    "text": "Fem!"
+  },
+  {
+    "id": "expedit-intro",
+    "text": "Nu jobbar du i affären! Lyssna på kunden. Ge rätt antal och tryck sedan på den gröna knappen."
+  },
+  {
+    "id": "fler",
+    "text": "Kunden vill ha fler. Räkna igen."
+  },
+  {
+    "id": "farre",
+    "text": "Oj, det blev för många. Räkna igen."
+  },
+  {
+    "id": "fel-sort",
+    "text": "Hoppsan, det var inte det kunden ville ha."
+  },
+  {
+    "id": "expedit-tack",
+    "text": "Tack så mycket! Här är pengarna."
+  },
+  {
+    "id": "vill-apple-1",
+    "text": "Kan jag få ett äpple, tack?"
+  },
+  {
+    "id": "vill-apple-2",
+    "text": "Kan jag få två äpplen, tack?"
+  },
+  {
+    "id": "vill-apple-3",
+    "text": "Kan jag få tre äpplen, tack?"
+  },
+  {
+    "id": "vill-apple-4",
+    "text": "Kan jag få fyra äpplen, tack?"
+  },
+  {
+    "id": "vill-banan-1",
+    "text": "Kan jag få en banan, tack?"
+  },
+  {
+    "id": "vill-banan-2",
+    "text": "Kan jag få två bananer, tack?"
+  },
+  {
+    "id": "vill-banan-3",
+    "text": "Kan jag få tre bananer, tack?"
+  },
+  {
+    "id": "vill-banan-4",
+    "text": "Kan jag få fyra bananer, tack?"
+  },
+  {
+    "id": "vill-morot-1",
+    "text": "Kan jag få en morot, tack?"
+  },
+  {
+    "id": "vill-morot-2",
+    "text": "Kan jag få två morötter, tack?"
+  },
+  {
+    "id": "vill-morot-3",
+    "text": "Kan jag få tre morötter, tack?"
+  },
+  {
+    "id": "vill-morot-4",
+    "text": "Kan jag få fyra morötter, tack?"
+  },
+  {
+    "id": "vill-bulle-1",
+    "text": "Kan jag få en bulle, tack?"
+  },
+  {
+    "id": "vill-bulle-2",
+    "text": "Kan jag få två bullar, tack?"
+  },
+  {
+    "id": "vill-bulle-3",
+    "text": "Kan jag få tre bullar, tack?"
+  },
+  {
+    "id": "vill-bulle-4",
+    "text": "Kan jag få fyra bullar, tack?"
+  },
+  {
+    "id": "sort-intro",
+    "text": "Hjälp till att fylla på hyllorna! Frukt på en hylla, grönsaker på en, och bröd på en."
+  },
+  {
+    "id": "hint-frukt",
+    "text": "Det är en frukt. Lägg den bland frukten."
+  },
+  {
+    "id": "hint-gronsak",
+    "text": "Det är en grönsak. Lägg den bland grönsakerna."
+  },
+  {
+    "id": "hint-brod",
+    "text": "Det är bröd. Lägg det bland brödet."
+  },
+  {
+    "id": "sort-klar",
+    "text": "Nu är hyllorna fulla. Vilken fin affär!"
+  }
+]

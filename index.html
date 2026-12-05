@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- On skolappar.org Kotten, Skolappar's home button, floats at the top left: the 80 × 80 px there stay
+       empty (style.css, .bar and .start-top). -->
+  <title>Kottens affär – leka handla</title>
+  <meta name="description" content="Leka affär med Kotten: hitta sakerna på listan, betala med lika många mynt som prickar, jobba i kassan och fyll på hyllorna. För förskolan, 3–5 år.">
+  <meta name="theme-color" content="#c2562f">
+  <meta name="skolappar:version" content="1.0.0">
+  <meta name="skolappar:updated" content="2026-12-05">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <!-- Skolappar's snippet: anonymous counts of how the app is used, for its maker. Remove the line to opt out. -->
+  <script src="https://www.skolappar.org/kotten.js" defer></script>
+</head>
+<body>
+  <main id="app" class="app">
+    <!-- Start: three pictures, one per game. Nothing to read: Kotten says it. -->
+    <section class="screen" id="start">
+      <div class="start-top">
+        <button class="kotten-big" id="hello" type="button" aria-label="Kotten säger hej">
+          <img src="kotten/hej.svg" alt="">
+        </button>
+        <div class="start-tools">
+          <button class="icon-button" id="sound" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+        </div>
+      </div>
+      <h1 id="title">Kottens affär</h1>
+      <div class="games" id="games"></div>
+      <p class="trains">Tränar: antal och räkning, ord för mat, lek och turtagning – Lpfö 18</p>
+      <!-- For the adult -->
+      <details class="adult" id="adult">
+        <summary>För vuxna</summary>
+        <div class="today" id="today"></div>
+        <p class="free"><b>Gratis – ingen reklam, inga köp, inget sparas utanför enheten.</b></p>
+        <p><b>Vad barnet övar.</b> Appen följer Lpfö 18, förskolans läroplan. Barnet får utveckla</p>
+        <ul>
+          <li>sin förmåga att <b>urskilja, uttrycka och använda matematiska begrepp</b> – antal och räkning: ett mynt för varje prick, lika många saker som kunden ber om, för få och för många,</li>
+          <li>sin förmåga att <b>leka</b>, fantisera och ta olika roller – kund och den som jobbar i affären,</li>
+          <li>sin förmåga att <b>samspela och turas om</b> – att lyssna på vad den andra vill ha,</li>
+          <li>ett rikt <b>språk</b> – ord för mat, och att sortera i grupper: frukt, grönsaker och bröd.</li>
+        </ul>
+        <p><b>Tre lekar.</b> <i>Handla med Kotten</i>: Kotten har en bildlista med två till fyra saker. Barnet hittar dem på hyllorna, lägger dem i korgen och betalar – varje sak kostar ett till fem mynt, visade som prickar. <i>Jobba i affären</i>: en kund säger vad den vill ha, och barnet ger rätt antal och trycker på den gröna knappen. <i>Fyll på hyllorna</i>: fri lek utan räkning – frukt, grönsaker och bröd på rätt hylla. Allt läses upp; barnet behöver inte kunna läsa. Det går att dra eller trycka.</p>
+        <p><b>Prata om det tillsammans</b></p>
+        <ul>
+          <li>Lek affär på riktigt med knappar eller kottar som pengar. Turas om att vara kund och den som säljer.</li>
+          <li>Räkna högt tillsammans när mynten läggs: ”ett, två, tre – tre prickar, tre mynt”.</li>
+          <li>I affären: vad är frukt, vad är grönsaker? Vad står på vår inköpslista i dag?</li>
+        </ul>
+        <p>Affären och mynten är påhittade; inga riktiga märken eller priser. Inget sparas utom hur mycket barnet har lekt, och det bara på den här enheten. Inga konton.</p>
+        <p>Röst: OmniVoice (k2-fsa, CC BY-NC). Built with Higgs Materials licensed from Boson AI USA, Inc., Copyright Boson AI USA, Inc., All Rights Reserved and Meta Llama 3 licensed under the Meta Llama 3 Community License, Copyright Meta Platforms, Inc., All Rights Reserved. Bilder: Shipholm draw. Kotten: Skolappar.</p>
+      </details>
+      <p class="version" id="version"></p>
+      <p class="version">Röst: OmniVoice · CC BY-NC</p>
+    </section>
+
+    <!-- A game: the bar, the play area, Kotten -->
+    <section class="screen" id="play" hidden>
+      <header class="bar">
+        <div class="progress" id="progress" role="progressbar" aria-label="Hur långt du har kommit" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0"></div>
+        <button class="icon-button" id="speak" type="button" aria-label="Säg igen">🗣️</button>
+        <button class="icon-button" id="sound2" type="button" aria-label="Ljud på" aria-pressed="true">🔊</button>
+      </header>
+      <div class="stage" id="stage"></div>
+      <footer class="foot">
+        <button class="kotten-small" id="kotten-btn" type="button" aria-label="Kotten säger det igen"><img id="kotten" src="kotten/vantar.svg" alt=""></button>
+        <p class="caption" id="caption" aria-live="polite"></p>
+        <button class="icon-button" id="home" type="button" aria-label="Till början">🏠</button>
+      </footer>
+    </section>
+
+    <!-- The end of a round: Kotten cheers, what the child handled, and one way on -->
+    <section class="screen" id="done" hidden>
+      <div class="party" id="party" aria-hidden="true"></div>
+      <img class="kotten-cheer" src="kotten/jublar.svg" alt="Kotten jublar">
+      <h2>Bra jobbat!</h2>
+      <div class="collection" id="collection" aria-label="Det du har handlat"></div>
+      <div class="done-buttons">
+        <button class="primary" id="again" type="button" aria-label="En gång till">↻ <span>En gång till</span></button>
+        <button class="secondary" id="home2" type="button" aria-label="Välj en annan lek">🏠</button>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
