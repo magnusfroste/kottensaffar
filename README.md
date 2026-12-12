@@ -1,13 +1,18 @@
 # Kottens affär – leka handla
 
-A Skolappar app for förskolan (children aged 3–5): pretend play in a small, invented shop with Kotten.
-Nothing needs reading: every instruction is a recorded line, and everything works by dragging or tapping.
+Leka affär med Kotten: hitta sakerna på bildlistan, betala med lika många mynt som prickar, jobba i kassan och fyll på hyllorna. För 3–5 år.
 
-Plain HTML, CSS and JavaScript, no build step, no packages. Built from Skolappar's "grund" starter:
-`app.js` is the engine (store on the device, play data, sounds, recorded lines, drag-or-tap, hints),
-`tasks.js` the content (the things, their shelves and prices, the games).
+![Kottens affär – leka handla](https://www.skolappar.org/images/0caf7bd21e16fc02a966fdd8b1a0e2ee.png)
 
-## Lpfö 18 (förskolans läroplan)
+**Spela:** https://kottensaffar.skolappar.org · **På Skolappar:** [skolappar.org/app/kottensaffar](https://www.skolappar.org/app/kottensaffar) · öppen källkod (MIT)
+
+## Om appen
+
+Barnet hjälper Kotten att handla i en liten påhittad affär. Kotten har en bildlista med två till fyra saker som barnet hittar på hyllorna och lägger i korgen. I kassan kostar varje sak ett till fem mynt, som visas som prickar: barnet lägger ett mynt på varje prick medan Kotten räknar högt. Sedan byter barnet roll och jobbar i affären: kunden ber om "tre äpplen, tack", och barnet ger rätt antal. I den fria leken fyller barnet på hyllorna med frukt, grönsaker och bröd. Allt läses upp, inget kräver läsning, och det finns ingen tidtagning och inget att förlora. Gratis, ingen reklam och inga köp.
+
+## Läroplanen
+
+Kottens affär är gjord för förskolan och utgår från förskolans läroplan, Lpfö 18.
 
 Förskolan has no centralt innehåll, so `curriculum.json` is `[]`. The app supports these goals,
 in plain words – barnet får utveckla:
@@ -17,6 +22,18 @@ in plain words – barnet får utveckla:
 - sin förmåga att **leka**, fantisera och ta olika roller (kund och den som jobbar i affären);
 - sin förmåga att **samspela och turas om** – att lyssna på vad den andra vill ha;
 - ett rikt **språk**: ord för mat, och att sortera i grupper (frukt, grönsaker, bröd).
+
+## Om Skolappar
+
+Kottens affär är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lpfö 18 för förskolan, Lgr22 för grundskolan), är gratis att använda och är öppen källkod. Kottens affär körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
+
+## Kör lokalt
+
+Vanlig HTML, CSS och JavaScript utan byggsteg. Servera mappen med valfri webbserver:
+
+```bash
+python3 -m http.server 8080
+```
 
 ## The three games (a round each, then Kotten cheers)
 
@@ -51,3 +68,13 @@ given, things sorted) and "Gratis – ingen reklam, inga köp, inget sparas utan
 - `kotten/` – the official Kotten pictures from skolappar.org/kotten/.
 
 Progress (rounds played, today's summary, sound on/off) is kept in `localStorage` on the device only.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
